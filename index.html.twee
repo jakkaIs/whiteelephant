@@ -1,0 +1,277 @@
+:: StoryTitle
+index.html
+
+
+:: StoryData
+{
+  "ifid": "ea3d7b1e-53e1-4a2a-bce0-d27ff61c9da5",
+  "format": "Harlowe",
+  "format-version": "3.3.9",
+  "zoom": 0.3
+}
+
+
+:: build a new monument {"position":"2525,325","size":"100,100"}
+you design a gaint flag, a 100 meter tall, glow in the dark, south african flag. it will become a national landmark and tourist attraction (hopefully). a symbol of nationhood and common identity. 
+this will unite the country
+
+
+[[try build the 100 meter, glow in the dark flag]]
+
+
+
+:: build the sports stadium for the previously neglected town {"position":"1325,875","size":"100,100"}
+R10 million was planned to be used for a new sports stadium. R15 million has been spent and within months, the stadium stands unfinished and has become overgrown and unusable. 
+government budget and spending has increased — though, officially, the two are unrelated. 
+the completion of the project has now been delayed for another three years.
+
+[[laugh, move on, forget. this is just a small town in a big country]] 
+
+
+:: construct {"position":"2300,700","size":"100,100"}
+the bridge was made to prioritise white people and their cars, those road networks  displaced hundreds, you asshole. 
+revisiting the project is seen as perpetuating inequality rather than addressing it.
+
+
+[[continue construction]]
+
+[[nevermind]] 
+
+
+
+
+
+
+
+:: continue {"position":"1450,750","size":"100,100"}
+R10 million has been allocated for the next project: a new sports stadium for the local community.
+this town has long been neglected and lacks any proper community infrastructure, leaving local teams to play on dusty flats.
+construction of the stadium will mark progress — a step toward improving daily life.
+
+[[build the sports stadium for the previously neglected town]]
+
+
+
+
+
+:: continue building - new homes are needed {"position":"1900,750","size":"100,100"}
+thousands have already been spent on the building new functional houses,homes with clean running water and (mostly) reliable electricity. 
+some people have homes.
+however, millions were spent making empty crumbled buildings. unfit house anyone, standing without even a door. there are now ghost towns littered across the country, people do not have livable homes.
+
+
+[[continue]] 
+
+[[now what]]
+
+
+
+
+:: continue construction {"position":"2175,825","size":"100,100"}
+why would anyone want a segregative bridge to be continued? the space and resources could be better placed. but no one can agree on where, and no one can organise to actually continue the construction.  
+the bridge stands incomplete a jagged line in the capetonian skyline but 
+
+
+[[now what]] 
+
+
+:: continue construction and drive home- continue the construction that was left behind by the old regime.\  {"position":"2325,450","size":"100,100"}
+it has been 50 years, and it is a new day. work will continue on the freeway; no longer will it stand stagnat. a painful scar and a smudge on the city skyline to be made into something new, an opportunity for a new approach. to address traffic congestion and finally create sensible development in the city. 
+while it could make space for other things within the city, a more reliable route across the city is needed. 
+
+
+[[construct]]
+
+[[nevermind]]
+
+
+
+:: dismantle – tear down the remnants of the old world and build a new {"position":"2125,150","size":"100,100"}
+monuments and statues are removed (well, a few of them), streets were renamed, buildings were re-contextualised, streets were renamed again, townships were reconstructed, streets were renamed again because no one can agree (we know the roads already, the names do not matter anymore, even if you are lost)
+
+[[go home]]
+
+[[build a new monument]]
+
+
+
+:: dont step on the legos as you walk, it hurts, and there is not much else you can do {"position":"1725,1025","size":"100,100"}
+a comunal nation wide joke. a sports stadium with no grass.
+it does not matter anymore, you did not step on the legos.
+
+
+[[now what]] 
+
+
+
+:: drive home {"position":"2200,525","size":"100,100"}
+the freeway is unfinished, standing aimlessly in the middle of the city. almost feeling like a scar or monument to the past everyone is sure on how to fix, but each idea is different.
+
+
+[[continue construction and drive home- continue the construction that was left behind by the old regime. ]] 
+
+[[now what]] 
+
+
+:: forgive and accept - allow for reconciliation and forgiveness to move forward, trust those in charge {"position":"1475,475","size":"100,100"}
+truth and reconciliation has been made - more or less, the damage was unfathomably vast, this was hardly something that can be 'fixed' - but many people did not achieve the justice they wanted. community centres will hopefully be built to bring people together and create undivided spaces after all this time apart.  
+
+while better than the last regime, corruption begins to fester (as it always does). 
+the people wait, but projects stall, cities remain unfinished while officials live in luxury.
+maybe the next project will be the one, the one that will work.
+
+
+[[continue]]
+
+
+
+:: give up {"position":"1950,1300","size":"100,100"}
+you cannot just give up
+
+
+[[the beginning]] 
+
+
+:: go home {"position":"2300,275","size":"100,100"}
+do you: 
+
+
+[[take the old route - take the dysfunctional and dagerous public transport system, the long way, the one that reminds you that these roads were not designed to connect everyone to the city]]
+
+[[continue construction and drive home- continue the construction that was left behind by the old regime. ]]
+
+
+
+:: laugh, move on, forget. this is just a small town in a big country {"position":"1525,950","size":"100,100"}
+the stadium is forgotten and unusable, it was never functioning to begin with. the local team still plays in a random grass field while an empty building does nothing but take up space and maintenance funds.
+
+they build and they forget it needs to be finished and maintained to benefit anyone. projects are begun but forgotten, too expensive to actually be built, left like a child playing with legos and forgetting about them. 
+
+
+[[dont step on the legos as you walk, it hurts, and there is not much else you can do]]
+
+
+
+:: nevermind {"position":"2500,700","size":"100,100"}
+public transport is dangerous and dysfunctional and a freeway stands unfinished, a road that ramps off into nowhere. the ghost bridge shades the city, reminding you of the unconfronted and unresolved problems of the past. going home will always be difficult.
+
+congrats you did nothing.
+
+
+[[now what]] 
+
+
+:: now what {"position":"2050,1100","size":"100,100"}
+no one is happy and no one can agree
+maybe try again
+
+
+[[the beginning]] 
+
+[[give up]]
+
+
+
+:: people have already been moved and built up homes where they are {"position":"1725,825","size":"100,100"}
+great, you did nothing
+
+congrats
+
+
+[[now what]] 
+
+
+:: rebuild – begin restoring the old structures, promising a fresh start. {"position":"1625,350","size":"100,100"}
+reconstruction begins. cranes rise; roads begin to roll out. 
+in war, neither side is free of sin, and in the past century you have learnt to be wary of leadership, even if it is democratic and new. 
+
+
+do you:
+
+[[forgive and accept - allow for reconciliation and forgiveness to move forward, trust those in charge]]
+
+[[watch closely - they overthrew the old regime, but power corrupts]]
+
+
+:: reconstruct and develop {"position":"1850,575","size":"100,100"}
+homes will be made! houses which are to be affordable homes for those who were displaced and abandoned by the old regime. 
+housing, clean running water, reliable electricity. 
+
+
+do you:
+
+[[continue building - new homes are needed]]
+
+[[people have already been moved and built up homes where they are]]
+
+
+
+:: take the old route - take the dysfunctional and dagerous public transport system, the long way, the one that reminds you that these roads were not designed to connect everyone to the city {"position":"2100,375","size":"100,100"}
+the public transport is dangerous and dysfunctional; it will get you home, but not easily. 
+
+
+[[drive home]]
+
+[[take the public transport]]
+
+
+
+
+
+
+
+
+:: take the public transport {"position":"2075,600","size":"100,100"}
+you got home. it was long, unpleasant, and dangerous. there is an unfinished freeway that could be used to better this dysfunctional transport. it looms over the city, taking space like a scar on the skyline. it reminds you of the unresolved past. 
+someone should do something about that, it is a waste of space and a pain to the eyes.
+
+
+[[construct]] 
+
+[[nevermind]] 
+
+
+
+:: the beginning {"position":"1750,125","size":"100,100"}
+the old regime has fallen the people have won and are finally represented in a democracy. its strongholds, built on separation and glorification left as husks of the past, crumbled but not erased. the battle has been won, but the war is not over. while very young and inexperienced, the new government has the chance to make the country one for the first time.  
+
+
+do you:
+
+[[rebuild – begin restoring the old structures, promising a fresh start.]] 
+
+[[dismantle – tear down the remnants of the old world and build a new]] 
+
+
+
+
+
+:: try build the 100 meter, glow in the dark flag {"position":"2750,525","size":"100,100"}
+your proposal of the flag united the country, something that happens so rarely. 
+it was a monument, a monumental waste of money. 
+everyone agreed with eachother, and no one wanted a 100 meter tall, glow in the dark, south african flag that would cost R22 million. 
+
+
+[[you win]]
+
+
+:: watch closely - they overthrew the old regime, but power corrupts {"position":"1800,425","size":"100,100"}
+everyone is watching closely, everyone sees it, you are not special for knowing. we all know it. 
+
+
+[[reconstruct and develop]]
+
+
+
+
+
+:: you win {"position":"2700,775","size":"100,100"}
+hooray for you
+no one is really happy, but at least they agree on this.
+
+this settled upon unity will not last long.
+
+
+[[the beginning]] 
+
+
